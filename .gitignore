@@ -1,0 +1,35 @@
+# Gradle and build outputs
+.gradle/
+build/
+out/
+bin/
+*.class
+
+# Minecraft dev runtime and generated files
+run/
+logs/
+crash-reports/
+saves/
+config/
+*.log
+
+# Compiled JARs (keep Gradle wrapper)
+*.jar
+!gradle/wrapper/gradle-wrapper.jar
+
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+secrets.json
+local.properties
+
+# IDE and OS files
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+Thumbs.db
+Desktop.ini
+.DS_Store

@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "id": "chestmemory",
+  "version": "${version}",
+  "name": "ChestMemory",
+  "description": "Zero-stutter client-side storage memory and 3D chest search assistant. Remembers containers you open and highlights searched items in 3D. Created by abdou dev.",
+  "authors": [
+    "abdou dev"
+  ],
+  "contact": {
+    "discord": "https://discord.gg/YOUR_INVITE_LINK"
+  },
+  "license": "MIT",
+  "icon": "assets/chestmemory/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.abderrahmane.chestmemory.ChestMemoryClient"
+    ],
+    "modmenu": [
+      "com.abderrahmane.chestmemory.compat.ChestMemoryModMenu"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "sodium": "*",
+    "iris": "*"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/YOUR_INVITE_LINK"
+      }
+    }
+  }
+}

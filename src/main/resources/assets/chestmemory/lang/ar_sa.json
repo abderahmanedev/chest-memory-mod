@@ -1,0 +1,78 @@
+{
+  "key.category.chestmemory.main": "ذاكرة الصناديق ChestMemory",
+  "category.chestmemory.main": "ذاكرة الصناديق ChestMemory",
+  "key.chestmemory.open_search": "فتح البحث / البحث السريع عن العنصر المؤشَّر",
+  "key.chestmemory.clear_highlight": "إزالة التحديد ثلاثي الأبعاد",
+
+  "chestmemory.screen.search": "البحث في ذاكرة الصناديق",
+  "chestmemory.screen.settings": "إعدادات ChestMemory",
+  "chestmemory.subtitle.chests_remembered": "%s صندوقاً محفوظاً في %s",
+  "chestmemory.subtitle.chests_remembered_single": "صندوق واحد محفوظ في %s",
+
+  "chestmemory.search.label": "البحث في التخزين",
+  "chestmemory.search.placeholder": "ابحث باسم العنصر أو المعرّف أو التطوير أو الشولكر...",
+
+  "chestmemory.filter.all": "كل العناصر",
+  "chestmemory.filter.nearest": "الأقرب أولاً",
+  "chestmemory.filter.most_quantity": "الأكثر كمية",
+  "chestmemory.filter.enchanted": "المطوّرة",
+  "chestmemory.filter.chests": "الصناديق المحفوظة",
+
+  "chestmemory.badge.shulker": "[شولكر]",
+  "chestmemory.badge.shulker_colored": "[شولكر: %s]",
+  "chestmemory.badge.double_chest": "[مزدوج]",
+  "chestmemory.badge.ender_chest": "[صندوق إندر]",
+  "chestmemory.ender_chest_name": "صندوق الإندر",
+
+  "chestmemory.row.summary": "×%s • %s • %s",
+  "chestmemory.row.chest_count_one": "صندوق واحد",
+  "chestmemory.row.chest_count_many": "%s صناديق",
+  "chestmemory.row.distance": "%sم",
+  "chestmemory.row.distance_unknown": "عام",
+  "chestmemory.row.chest_summary": "%s خانات • %s عنصر",
+
+  "chestmemory.empty.items": "لا توجد عناصر مطابقة بعد. افتح الصناديق لحفظ محتواها!",
+  "chestmemory.empty.chests": "لا توجد صناديق محفوظة في هذا البُعد بعد.",
+  "chestmemory.breakdown.header": "%s — %s (الإجمالي ×%s)",
+  "chestmemory.chest_contents.header": "%s (%s, %s, %s) — %s عنصر",
+  "chestmemory.ender_contents.header": "صندوق الإندر — %s عنصر",
+
+  "chestmemory.button.chests": "الصناديق",
+  "chestmemory.button.highlight": "تحديد",
+  "chestmemory.button.highlight_all": "تحديد الكل",
+  "chestmemory.button.forget": "نسيان",
+  "chestmemory.button.back": "رجوع ->",
+  "chestmemory.button.clear_highlight": "إزالة التحديد",
+  "chestmemory.button.settings": "الإعدادات",
+  "chestmemory.button.done": "تم",
+  "chestmemory.button.reset": "استعادة الافتراضي",
+  "chestmemory.button.discord": "ديسكورد",
+
+  "chestmemory.tooltip.discord": "فتح رابط سيرفر ديسكورد (%s)",
+  "chestmemory.tooltip.clear_highlight": "إزالة التحديد ثلاثي الأبعاد الحالي",
+  "chestmemory.tooltip.forget_chest": "إزالة هذا الصندوق من ذاكرة ChestMemory",
+  "chestmemory.footer.author": "تطوير %s",
+
+  "chestmemory.hud.tracking": "%s • ×%s في %s • الأقرب %s (%s للإلغاء)",
+  "chestmemory.hud.tracking_nodist": "%s • ×%s في %s (%s للإلغاء)",
+  "chestmemory.world.badge": "%sم • ×%s",
+  "chestmemory.world.badge_nearest": "* %sم • ×%s",
+
+  "chestmemory.message.tracking_started": "[ChestMemory] جاري تحديد %s في %s",
+  "chestmemory.message.no_matches": "[ChestMemory] لا يوجد %s في الصناديق المحفوظة هنا",
+  "chestmemory.message.cleared": "[ChestMemory] تم مسح التحديد",
+
+  "chestmemory.dim.overworld": "العالم العادي",
+  "chestmemory.dim.the_nether": "النذر",
+  "chestmemory.dim.the_end": "الإند",
+
+  "chestmemory.setting.highlight_radius": "مدى التحديد: %sم",
+  "chestmemory.setting.show_guide_line": "خط التوجيه ثلاثي الأبعاد",
+  "chestmemory.setting.auto_clear_on_open": "مسح التحديد عند فتح الصندوق",
+  "chestmemory.setting.highlight_duration": "الانتهاء التلقائي",
+  "chestmemory.setting.highlight_duration.manual": "يدوي",
+  "chestmemory.setting.highlight_duration.seconds": "%sث",
+  "chestmemory.setting.index_shulkers": "فهرسة محتوى الشولكر",
+  "chestmemory.setting.prune_broken": "حذف الصناديق المكسورة تلقائياً",
+  "chestmemory.setting.remember_ender_chest": "تذكّر صندوق الإندر"
+}

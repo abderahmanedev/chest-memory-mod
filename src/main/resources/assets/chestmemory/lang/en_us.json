@@ -1,0 +1,78 @@
+{
+  "key.category.chestmemory.main": "ChestMemory",
+  "category.chestmemory.main": "ChestMemory",
+  "key.chestmemory.open_search": "Open ChestMemory Search / Quick Find Hovered",
+  "key.chestmemory.clear_highlight": "Clear 3D Chest Highlight",
+
+  "chestmemory.screen.search": "ChestMemory Storage Search",
+  "chestmemory.screen.settings": "ChestMemory Settings",
+  "chestmemory.subtitle.chests_remembered": "%s containers remembered in %s",
+  "chestmemory.subtitle.chests_remembered_single": "1 container remembered in %s",
+
+  "chestmemory.search.label": "Search Storage",
+  "chestmemory.search.placeholder": "Search items, IDs, enchants, or shulker contents...",
+
+  "chestmemory.filter.all": "All Items",
+  "chestmemory.filter.nearest": "Nearest First",
+  "chestmemory.filter.most_quantity": "Most Quantity",
+  "chestmemory.filter.enchanted": "Enchanted",
+  "chestmemory.filter.chests": "Remembered Chests",
+
+  "chestmemory.badge.shulker": "[Shulker]",
+  "chestmemory.badge.shulker_colored": "[Shulker: %s]",
+  "chestmemory.badge.double_chest": "[Double]",
+  "chestmemory.badge.ender_chest": "[Ender Chest]",
+  "chestmemory.ender_chest_name": "Ender Chest",
+
+  "chestmemory.row.summary": "x%s • %s • %s",
+  "chestmemory.row.chest_count_one": "1 chest",
+  "chestmemory.row.chest_count_many": "%s chests",
+  "chestmemory.row.distance": "%sm",
+  "chestmemory.row.distance_unknown": "Global",
+  "chestmemory.row.chest_summary": "%s stacks • %s items",
+
+  "chestmemory.empty.items": "No matching items remembered yet. Open chests to record them!",
+  "chestmemory.empty.chests": "No remembered containers in this dimension yet.",
+  "chestmemory.breakdown.header": "%s — %s (x%s total)",
+  "chestmemory.chest_contents.header": "%s (%s, %s, %s) — %s items",
+  "chestmemory.ender_contents.header": "Ender Chest — %s items",
+
+  "chestmemory.button.chests": "Chests",
+  "chestmemory.button.highlight": "Highlight",
+  "chestmemory.button.highlight_all": "Highlight All",
+  "chestmemory.button.forget": "Forget",
+  "chestmemory.button.back": "<- Back",
+  "chestmemory.button.clear_highlight": "Clear Highlight",
+  "chestmemory.button.settings": "Settings",
+  "chestmemory.button.done": "Done",
+  "chestmemory.button.reset": "Reset Defaults",
+  "chestmemory.button.discord": "Discord",
+
+  "chestmemory.tooltip.discord": "Open Discord invite link (%s)",
+  "chestmemory.tooltip.clear_highlight": "Clear active 3D chest highlight",
+  "chestmemory.tooltip.forget_chest": "Remove this container from ChestMemory",
+  "chestmemory.footer.author": "By %s",
+
+  "chestmemory.hud.tracking": "%s • x%s in %s • Nearest %s (%s to clear)",
+  "chestmemory.hud.tracking_nodist": "%s • x%s in %s (%s to clear)",
+  "chestmemory.world.badge": "%sm • x%s",
+  "chestmemory.world.badge_nearest": "* %sm • x%s",
+
+  "chestmemory.message.tracking_started": "[ChestMemory] Highlighting %s in %s",
+  "chestmemory.message.no_matches": "[ChestMemory] No remembered chests contain %s here",
+  "chestmemory.message.cleared": "[ChestMemory] Highlight cleared",
+
+  "chestmemory.dim.overworld": "Overworld",
+  "chestmemory.dim.the_nether": "Nether",
+  "chestmemory.dim.the_end": "The End",
+
+  "chestmemory.setting.highlight_radius": "Highlight Radius: %sm",
+  "chestmemory.setting.show_guide_line": "Guide Tracer Line",
+  "chestmemory.setting.auto_clear_on_open": "Auto-Clear on Open",
+  "chestmemory.setting.highlight_duration": "Auto-Expire",
+  "chestmemory.setting.highlight_duration.manual": "Manual",
+  "chestmemory.setting.highlight_duration.seconds": "%ss",
+  "chestmemory.setting.index_shulkers": "Index Shulker Contents",
+  "chestmemory.setting.prune_broken": "Prune Broken Chests",
+  "chestmemory.setting.remember_ender_chest": "Remember Ender Chest"
+}
